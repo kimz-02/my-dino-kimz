@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <!-- Links your custom CSS styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="pink-bg" id="body-bg">
+
+    <!-- SCREEN 1: Soft Pink Start Screen -->
+    <div id="screen-1">
+        <button class="btn" id="start-btn">press here</button>
+    </div>
+
+    <!-- SCREEN 2: Pastel Green Neon Heart Screen -->
+    <div id="screen-2" class="dino-container hidden">
+        <div class="image-wrapper">
+            <div class="speech-bubble">hello.</div>
+            <!-- The canvas canvas container that displays your pulsing neon line heart -->
+            <canvas id="heartCanvas" width="240" height="240"></canvas>
+        </div>
+        <button class="btn bottom-left-btn" id="next-btn">click here!!</button>
+    </div>
+
+    <!-- SCREEN 3: Birthday Question Screen -->
+    <div id="screen-3" class="message-box hidden">
+        <div class="message-text">happy birthdayyyyyyyyy !! do you like it ?</div>
+        <div class="btn-group">
+            <button class="btn" id="like-btn">i like it</button>
+            <button class="btn dislike-style" id="dislike-btn">no i don't</button>
+        </div>
+    </div>
+
+    <!-- SCREEN 4: Final Message Screen -->
+    <div id="screen-4" class="message-box hidden">
+        <div class="message-text" id="final-text"></div>
+        <button class="btn close-btn-margin" id="thankyou-btn">thankyou 🚪</button>
+    </div>
+
+    <!-- Links your custom JS interaction scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
